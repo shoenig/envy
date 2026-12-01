@@ -1,7 +1,7 @@
-cattlecloud.net/go/babycli v0.2.0 h1:niw4uPiFQT7bekq8OJ3LoiIsz2B7L6EZcO+esMx9AP0=
-cattlecloud.net/go/babycli v0.2.0/go.mod h1:IhC9GNNMMlDr5sx/lMFBDa1d7jvkI1sluTPsKbpvoAU=
-cattlecloud.net/go/stacks v1.1.2 h1:sr4bYJBh1Y14js/ZSA8F0dRJO+Bf3SLGvkgIBngDu1I=
-cattlecloud.net/go/stacks v1.1.2/go.mod h1:FvyB+rT9qnhvNz9ZmP7xuueS130Q85TXJdd+xqVbSK8=
+cattlecloud.net/go/babycli v0.2.3 h1:1in/6M7p9NcPhrra383OnfiOGJN+8C/Aj+j1iX9g9CU=
+cattlecloud.net/go/babycli v0.2.3/go.mod h1:3LABFGN1bV6T6LHSF9SnuFf3Xupb5lYwUf1vYd/oHJc=
+cattlecloud.net/go/stacks v1.1.3 h1:tPsMsQ3zE8nLZ+M+hqHM6GDLyfeMS8dcocAC9TCL5f0=
+cattlecloud.net/go/stacks v1.1.3/go.mod h1:rkbB7YWTcP2QLwBk14BiKH6AaUCBi/EMKPi1XnoAx08=
 github.com/danieljoos/wincred v1.2.3 h1:v7dZC2x32Ut3nEfRH+vhoZGvN72+dQ/snVXo/vMFLdQ=
 github.com/danieljoos/wincred v1.2.3/go.mod h1:6qqX0WNrS4RzPZ1tnroDzq9kY3fu1KwE7MRLQK4X0bs=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
