@@ -1,9 +1,9 @@
 module github.com/shoenig/envy
 
-go 1.26
+go 1.27
 
 require (
-	cattlecloud.net/go/babycli v0.2.0
+	cattlecloud.net/go/babycli v0.2.3
 	github.com/gojuno/minimock/v3 v3.4.7
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/hashicorp/go-uuid v1.0.3
@@ -16,7 +16,7 @@ require (
 )
 
 require (
-	cattlecloud.net/go/stacks v1.1.2 // indirect
+	cattlecloud.net/go/stacks v1.1.3 // indirect
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
